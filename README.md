@@ -1,16 +1,13 @@
-## Hi there 👋
+## just oppsilly, writing code 👋
 
-<!--
-**oppsilly/oppsilly** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Exploring memory safety, systems programming, and high-performance CLI tools. Based in Singapore.
 
-Here are some ideas to get you started:
+- currently deep in low-level systems
+- learning Git the slow way
+- reading docs more than books lately
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=oppsilly&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=ayu" alt="oppsilly GitHub stats" />
+
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oppsilly&layout=compact&langs_count=8&hide_border=true&theme=ayu" alt="Top languages" />
+
+<img src="https://img.shields.io/badge/WebAssembly-58a6ff?style=for-the-badge&logoColor=white" alt="WebAssembly" /> <img src="https://img.shields.io/badge/Rust-58a6ff?style=for-the-badge&logoColor=white" alt="Rust" /> <img src="https://img.shields.io/badge/Linux-58a6ff?style=for-the-badge&logoColor=white" alt="Linux" /> <img src="https://img.shields.io/badge/Git-58a6ff?style=for-the-badge&logoColor=white" alt="Git" />
